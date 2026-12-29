@@ -15,9 +15,9 @@ import fs from 'node:fs/promises';
 // Edita esta lista con URLs públicas de productos, catálogos o APIs JSON abiertas
 // (Shopify `/products.json`, WooCommerce `/wp-json/wc/store/v1/products`, etc.).
 const TARGETS = [
-  // { name: 'Farmatodo', url: 'https://www.farmatodo.com.ve/', defaultCurrency: 'VES' },
-  // { name: 'Gama', url: 'https://gamaenlinea.com/es/', defaultCurrency: 'VES' },
-  // { name: 'Automercados Plaza', url: 'https://vallearriba.elplazas.com/', defaultCurrency: 'VES' },
+  { name: 'Farmatodo', url: 'https://www.farmatodo.com.ve/', defaultCurrency: 'VES' },
+  { name: 'Gama', url: 'https://gamaenlinea.com/es/', defaultCurrency: 'VES' },
+  { name: 'Automercados Plaza', url: 'https://vallearriba.elplazas.com/', defaultCurrency: 'VES' },
   // { name: 'Producto HTML', url: 'https://tutienda.com/producto/harina-pan', defaultCurrency: 'USD' },
 ];
 
